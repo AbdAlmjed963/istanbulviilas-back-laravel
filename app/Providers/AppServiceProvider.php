@@ -11,7 +11,10 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+      // إخبار لارافيل بالمسار الجديد للمجلد العام
+        $this->app->bind('path.public', function() {
+            return '/home/istanbul/public_html/api.istanbulviillas.com';
+        });
     }
 
     /**

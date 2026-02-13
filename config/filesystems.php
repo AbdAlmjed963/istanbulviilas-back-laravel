@@ -74,7 +74,7 @@ return [
     */
 
     'links' => [
-        public_path('storage') => storage_path('app/public'),
+       '/home/istanbul/public_html/api.istanbulviillas.com/storage' => storage_path('app/public'),
     ],
 
 ];
